@@ -1,7 +1,7 @@
 {
-  "versionName": "11.1.0",
-  "versionCode": 110100,
-  "apkUrl": "https://github.com/DEvBOLT19/horizon-updates/releases/download/v11.1.0/lemon-v11.1.0.apk",
-  "sha256": "20e499d5cd8d0af5d1bff380d7689595c771f9e9fe2b4733fe42770d3a2608de",
-  "releaseNotes": "Lemon v11.1.0 is available."
+  "versionName": "11.2.0",
+  "versionCode": 110200,
+  "apkUrl": "https://github.com/DEvBOLT19/horizon-updates/releases/download/v11.2.0/lemon-v11.2.0.apk",
+  "sha256": "7fcc759b707cc81ff7a4a8469564e96e9e34f202826cc5602709a541fb82261b",
+  "releaseNotes": "Lemon v11.2.0 is available."
 }
