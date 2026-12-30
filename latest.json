@@ -1,7 +1,7 @@
 {
-  "versionName": "10.9.1",
-  "versionCode": 100901,
-  "apkUrl": "https://github.com/DEvBOLT19/horizon-updates/releases/download/v10.9.1/horizon-v10.9.1.apk",
-  "sha256": "38e33bf828bad440c6b6c70c71463073ca72a030deaa4aa53822f51c9221dc42",
-  "releaseNotes": "Horizon v10.9.1 is available."
+  "versionName": "11.0.0",
+  "versionCode": 110000,
+  "apkUrl": "https://github.com/DEvBOLT19/horizon-updates/releases/download/v11.0.0/horizon-v11.0.0.apk",
+  "sha256": "95fafb2c76dcf6a88af1ce80327be7c4e2efb85583ece13ea14a214ff310938b",
+  "releaseNotes": "Horizon v11.0.0 is available."
 }
